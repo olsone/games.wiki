@@ -1,4 +1,6 @@
 ![king](https://github.com/olsone/games/blob/master/9d9damashi/king/King.png)
+## Introduction
+
 I decided to implement a mashup between the MunchMan game for TI-99/4A (1982) and Katamari Damacy for PS2 (2004).
 
 You are the small green MunchMan, tasked by the King with rolling up all the Hoonos. 

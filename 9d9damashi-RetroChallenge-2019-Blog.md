@@ -1,3 +1,25 @@
+
+I decided to implement a mashup between the MunchMan game for TI-99/4A (1982) and Katamari Damacy for PS2 (2004).
+
+You are the small green MunchMan, tasked by the King with rolling up all the Hoonos. 
+
+On the TMS9918 video chip (1975), I implement an overhead view scrolling maze, with a rolling cylinder.for the Katamari ball.
+
+When you roll over Hoonos, they "stick" to the rolling cylinder. As the smushed Hoonos go round and round, they are afterwards drawn with foreshortening (texture sampling). 
+
+Music is in 3 voices using the FORTI player. About 30 seconds of the coda from KatamatiOnTheRocks.mid.
+
+Goals are to implement:
+* Keyboard/joystick side to side control
+* A better maze 
+* Hoonos walking the maze
+* Maze scrolling left and right.
+* A set of bigger monsters that you can't roll up, taken from other TI games.
+* A roller that grows in size enabling you to roll up bigger monsters.
+* A 2d rotated texture map for the environment.
+. 
+The game runs on a TI-99/4A with 32k memory expansion.
+
 # Log
 ##  2/23/2019
 *     Start of project.

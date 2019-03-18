@@ -15,8 +15,13 @@
 ##  2/27/19
 *     music based on forti
 ##  2/28/19
-*     boring renderer
+*     boring renderer scrolls a checkerboard.
 *     rng
 ##  3/1/19
-    
+*     something
 ##  3/9/19 
+*     Simple maze generator.
+*     Odd/Even frame to smooth screen updates.
+## 3/17/19
+*     Add up to 12 hoono sprites spawning in offscreen portion of maze.
+*     Rewrite hoono animation routine for new sprites.

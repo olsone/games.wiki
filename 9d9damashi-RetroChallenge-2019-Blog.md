@@ -7,6 +7,7 @@
 *     Write rororapu routine. Any key to smush hoonos, to test roller.
 *     Sketched some hoonos.
 ##  2/24/2019
+![king](https://github.com/olsone/games/blob/master/9d9damashi/king/King.png)
 *     Made King in Magellan.
 *     Wrote magellan.a99 loader routines
 *     found all hoonos in munchg.bin

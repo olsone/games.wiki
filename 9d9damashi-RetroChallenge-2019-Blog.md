@@ -24,29 +24,57 @@ The game runs on a TI-99/4A with 32k memory expansion.
 
 # Log
 ##  2/23/2019
-*     Start of project.
-*     Reuse g2.a99 utilities.
-*     Implement roller.
-*     Implement scrolling checkerboard field to test memory bandwidth.
-*     Write rororapu routine. Any key to smush hoonos, to test roller.
-*     Sketched some hoonos.
+* Start of project. I will be using the XDT99 cross assembler in Cygwin.
+* Import my g2.a99 utilities for VDP (graphics).
+* Implement roller. It is 75 pixels "around" the cylinder. The buffer duplicates the first 36 pixels at the end, to make the drawing routine can be more efficient.
+* Implement scrolling checkerboard field to test memory bandwidth.
+* Write rororapu routine. Any key to smush hoonos, to test roller.
+* Searched MunchMan rom. Sketched some hoonos on graph paper.
+
 ##  2/24/2019
 ![king](https://github.com/olsone/games/blob/master/9d9damashi/king/King.png)
-*     Made King in Magellan.
-*     Wrote magellan.a99 loader routines
-*     found all hoonos in munchg.bin
-*     animated munchman, hoono sprites
-*     fixed rororapu routine.
+* Made King in Magellan, a character and screen editor.
+* Wrote magellan.a99 loader routines for the Magellan "source output" data structure.
+* Found all 20 hoono sprites in munchg.bin rom. They are 8x8 sprites with 8 animation frames each.
+* Animated munchman, hoono sprites. There are 3 munchman animation frames each for up, down etc but I'm only using up.
+* Debugged rororapu routine, the code that copies a sprite into the rollup buffer. A register counts up the first row of the rollup buffer that can be seen. When a sprite is rolled up, half the sprite goes into the unseen area. This looks good.
+
 ##  2/27/19
-*     music based on forti
+* Music added. The FORTI player is a TI FORTH-based music writing system that I had been reviving from Leon Weiss' 1984 product. For 9d9, I took my disassembly of two versions of Leon's ISR, formerly compiled with TI FORTH structured assembler (a very nice assembler) and repurposed it outside of the FORTH environment. Here, it plays 3 voicelines with some volume envelopes I tried. I use MIDI note numbers taken from the internet [KatamariOnTheRocks.mid](https://www.vgmusic.com/file/ab25e55aac5c1828f1aa9434d235dff2.html) . I only used the last 30 seconds of it, because it was easy to adapt and reprises the main themes.
+
+Here is a snippet. Note number-duration pairs. 60 is middle C, 0 is a rest. The duration is based on 192 as a whole note, which divides neatly down to 64ths. The usual quarter note in MIDI is 120. FORTI counts time using a fixed point number for time per tick. So the tempo can be adjusted. Tempo is represented as N/32 time per tick. The tick is 1/60 second.  I am using a tempo of N=48, which makes the eighth note(24) last 16/60 second, for a fast 225 bpm.
+
+`VOICE1`
+ `BYTE 59,24`
+ `BYTE 0,24`
+ `BYTE 59,24`
+ `BYTE 0,24`
+ `BYTE 59,24`
+ `BYTE 61,48`
+ `BYTE 63,24`
+
 ##  2/28/19
-*     boring renderer scrolls a checkerboard.
-*     rng
+* Boring renderer scrolls by cycling through 8 checkerboard patterns, as another measure of how many bytes can be written per frame (at a goal of 60 frames/sec). 
+* rng is a simple LFSR with a seed of 85d4:
+
+`; lfsr rng	   state in r13`
+`; r13(15) = r13(0) xor r13(3)`
+`rng  mov r13,r0`
+ `srl r0,3`
+ `xor r13,r0`
+ `srl r13,1`
+ `andi r0,1`
+ `src r0,1`
+ `soc r0,r13`
+ `rt`
+ 
+
 ##  3/1/19
-*     something
+* I worked on bug fixing. I added a music player feature where duration 255 means add the next word to duration, so tied whole notes of 384 can be played. 
+
 ##  3/9/19 
-*     Simple maze generator.
-*     Odd/Even frame to smooth screen updates.
+* Simple maze generator.
+* Odd/Even frame to smooth screen updates.
 ## 3/17/19
-*     Add up to 12 hoono sprites spawning in offscreen portion of maze.
-*     Rewrite hoono animation routine for new sprites.
+* Add up to 12 hoono sprites spawning in offscreen portion of maze.
+* Rewrite hoono animation routine for new sprites.

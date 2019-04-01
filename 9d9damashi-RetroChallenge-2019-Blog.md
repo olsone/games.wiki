@@ -81,15 +81,21 @@ Here is a snippet. Note number-duration pairs. 60 is middle C, 0 is a rest. The 
 
 ## 3/25/19 add the noise channel (and sprite). buggy. call kpax for tempo.
 
-## 3/27/19 move all the sprites into chardefs.a99. make hootbl define sprite behavior. 
- New flags for stationary, directional. 
- Added Attack ships, Tombstone city, Amazeing, more.
+## 3/27/19 
+* Move all the sprites into chardefs.a99. 
+* Make hootbl define sprite behavior. New flags for stationary, directional. 
+* Added Attack ships, Tombstone city, Amazeing, more.
 
 ## 3/30/19 add microsurgeon, cars and carcasses, ti invaders, e.t. at sea.
- hoonos not random anymore.
- bugfixes: directional sprite, chomp sound
+* hoonos not random anymore. They appear in order.
+* bugfixes: directional sprite, chomp sound.
 
-## 3/31/19 add title sequence. Delete out of bound sprites. Use PAD for music WS. Add Zero Zap. 
+## 3/31/19 
+* Add intro sequence. 
+* Delete out of bound sprites. 
+* Use PAD for music WS. This gets the framerate back to normal during music.
+* Add Zero Zap. 
+* Unfinished: roller moves left/right, which would make this interactive.
 
 ## 4/1/19
 Video here:  https://youtu.be/Y5tM-xy7w4M

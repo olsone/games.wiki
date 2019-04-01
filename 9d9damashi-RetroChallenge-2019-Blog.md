@@ -22,6 +22,10 @@ Goals are to implement:
 . 
 The game runs on a TI-99/4A with 32k memory expansion.
 
+Screenshot:
+
+![screenshot](https://raw.githubusercontent.com/olsone/games/master/9d9damashi/king/Pinwheels.PNG)
+
 # Log
 ##  2/23/2019
 * Start of project. I will be using the XDT99 cross assembler in Cygwin.
@@ -100,14 +104,15 @@ I was going to order the sprites from microscopic to huge, but although Microsur
 
 ## 3/31/19 
 * Add intro sequence. 
+![](https://raw.githubusercontent.com/olsone/games/master/9d9damashi/king/MunkMan.png)
 * Delete out of bound sprites. 
 * Use PAD for music WS. This gets the framerate back to normal during music.
 * Add Zero Zap. 
 * Unfinished: roller moves left/right, which would make this interactive.
 
+
 ## 4/1/19
 * Added fugue.
-
 * Video here:  https://www.youtube.com/watch?v=writJ0I5fHg
 * [Download Here](https://github.com/olsone/games/blob/d59c1f2f6aa6ab08a5d02f9f70c808ffcc078ab5/9d9damashi/k2.dsk)
 

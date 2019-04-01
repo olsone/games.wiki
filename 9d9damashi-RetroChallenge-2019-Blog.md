@@ -78,3 +78,20 @@ Here is a snippet. Note number-duration pairs. 60 is middle C, 0 is a rest. The 
 ## 3/17/19
 * Add up to 12 hoono sprites spawning in offscreen portion of maze.
 * Rewrite hoono animation routine for new sprites.
+
+## 3/25/19 add the noise channel (and sprite). buggy. call kpax for tempo.
+
+## 3/27/19 move all the sprites into chardefs.a99. make hootbl define sprite behavior. 
+ New flags for stationary, directional. 
+ Added Attack ships, Tombstone city, Amazeing, more.
+
+## 3/30/19 add microsurgeon, cars and carcasses, ti invaders, e.t. at sea.
+ hoonos not random anymore.
+ bugfixes: directional sprite, chomp sound
+
+## 3/31/19 add title sequence. Delete out of bound sprites. Use PAD for music WS. Add Zero Zap. 
+
+## 4/1/19
+Video here:  https://youtu.be/Y5tM-xy7w4M
+[Download Here](https://github.com/olsone/games/blob/d59c1f2f6aa6ab08a5d02f9f70c808ffcc078ab5/9d9damashi/k2.dsk)
+

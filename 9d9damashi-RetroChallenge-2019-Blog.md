@@ -106,6 +106,8 @@ I was going to order the sprites from microscopic to huge, but although Microsur
 * Unfinished: roller moves left/right, which would make this interactive.
 
 ## 4/1/19
-Video here:  https://youtu.be/Y5tM-xy7w4M
-[Download Here](https://github.com/olsone/games/blob/d59c1f2f6aa6ab08a5d02f9f70c808ffcc078ab5/9d9damashi/k2.dsk)
+* Added fugue.
+
+* Video here:  https://www.youtube.com/watch?v=writJ0I5fHg
+* [Download Here](https://github.com/olsone/games/blob/d59c1f2f6aa6ab08a5d02f9f70c808ffcc078ab5/9d9damashi/k2.dsk)
 

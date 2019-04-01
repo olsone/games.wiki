@@ -75,20 +75,28 @@ Here is a snippet. Note number-duration pairs. 60 is middle C, 0 is a rest. The 
 ##  3/9/19 
 * Simple maze generator.
 * Odd/Even frame to smooth screen updates.
+
 ## 3/17/19
 * Add up to 12 hoono sprites spawning in offscreen portion of maze.
 * Rewrite hoono animation routine for new sprites.
 
-## 3/25/19 add the noise channel (and sprite). buggy. call kpax for tempo.
+## 3/25/19 
+* Add the noise channel (and sprite). buggy. 
+* call kpax for tempo + - keys.
 
 ## 3/27/19 
 * Move all the sprites into chardefs.a99. 
 * Make hootbl define sprite behavior. New flags for stationary, directional. 
 * Added Attack ships, Tombstone city, Amazeing, more.
 
-## 3/30/19 add microsurgeon, cars and carcasses, ti invaders, e.t. at sea.
+With the new sprite behavior flags, there can be X frames of animation in 4 directions. The Attack ship is one frame in 4 directions. MunchMan could be implemented this way (3 frames in each of 4 directions.) Cheese is an example of a stationary object. However, some bug can move the cheese.
+
+## 3/30/19 
+* add microsurgeon, cars and carcasses, ti invaders, e.t. at sea.
 * hoonos not random anymore. They appear in order.
 * bugfixes: directional sprite, chomp sound.
+
+I was going to order the sprites from microscopic to huge, but although Microsurgeon sprites look pretty good, they don't make a good opening. MunchMan sprites are still first--they have the most animation.
 
 ## 3/31/19 
 * Add intro sequence. 

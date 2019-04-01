@@ -116,3 +116,13 @@ I was going to order the sprites from microscopic to huge, but although Microsur
 * Video here:  https://www.youtube.com/watch?v=writJ0I5fHg
 * [Download Here](https://github.com/olsone/games/blob/d59c1f2f6aa6ab08a5d02f9f70c808ffcc078ab5/9d9damashi/k2.dsk)
 
+## To do
+* talking king mouth, blinking eyes
+* left-right roller moves
+* roller sizes: 1x2, 2x4, (3x6), maybe 4x8
+* fix maze bugs
+* sprites choose new directions at each maze turn.
+* load sprite def table only as needed (currently it's full, with 256 8x8 patterns). This will allow double size sprites.
+* sprites that are too big will damage you.
+* draw some sprites pixel-doubled until you are bigger than they are.
+* shrink MunchMan as you go, but show regular size in the corner.
